@@ -4,6 +4,8 @@ A Windows utility for reviewing Steam game update preferences across multiple lo
 
 Its written in C# with a little help from Astra - works like a dream - it can update steam game settings to "Immediate Update" for over 500 games in just a few seconds - very nifty indeed. No more scheduled game updates...Steam management is going to love this.
 
+The executable is not signed, so if you download the file it will have to be approved for use via the browser and/or Windows Defender Protection History if it gets quarantined.
+
 ## What the tool does
 
 | Action | Effect |
