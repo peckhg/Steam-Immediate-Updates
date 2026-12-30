@@ -1,0 +1,33 @@
+# Local Steam data, backups and queue reports
+Steam update backups/
+Steam-settings-*.txt
+Steam-scheduled-updates-*.txt
+Queue-*.txt
+*.acf
+*.vdf
+*.log
+logs/
+userdata/
+steamapps/
+appcache/
+
+# Local and compiled artifacts
+.vs/
+.vscode/
+*.suo
+*.user
+*.exe
+*.dll
+*.pdb
+*.zip
+*.msi
+[Bb]in/
+[Oo]bj/
+work/
+outputs/
+*.bak
+*.tmp
+.env
+.env.*
+Thumbs.db
+Desktop.ini
