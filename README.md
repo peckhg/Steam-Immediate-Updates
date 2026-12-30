@@ -2,6 +2,8 @@
 
 A Windows utility for reviewing Steam game update preferences across multiple local libraries. It can request immediate downloads for scheduled patches and set a separate preference for future updates.
 
+Its written in C# with a little help from Astra - works like a dream - it can update steam game settings to "Immediate Update" for over 500 games in just a few seconds - very nifty indeed. No more scheduled game updates...Steam management is going to love this.
+
 ## What the tool does
 
 | Action | Effect |
