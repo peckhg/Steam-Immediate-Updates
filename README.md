@@ -2,8 +2,6 @@
 
 A Windows utility for reviewing Steam game update preferences across multiple local libraries. It can request immediate downloads for scheduled patches and set a separate preference for future updates.
 
-**Source review only.** Windows blocked a local executable of version 2.0 during a file check and reported a virus or potentially unwanted application. The cause is unresolved. This repository contains no executable. Keep security protections enabled and withhold binary releases pending review.
-
 ## What the tool does
 
 | Action | Effect |
